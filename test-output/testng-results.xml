@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T11:47:51 IST" name="Default suite" finished-at="2025-11-25T11:51:53 IST" duration-ms="242609">
+    <groups>
+    </groups>
+    <test started-at="2025-11-25T11:47:51 IST" name="Default test" finished-at="2025-11-25T11:51:53 IST" duration-ms="242609">
+      <class name="testpackg.TestClassEM">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpackg.TestClassEM@43bc63a3]" started-at="2025-11-25T11:47:51 IST" name="setUp" finished-at="2025-11-25T11:48:30 IST" duration-ms="39184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreate()[pri:0, instance:testpackg.TestClassEM@43bc63a3]" started-at="2025-11-25T11:48:30 IST" name="testCreate" finished-at="2025-11-25T11:51:53 IST" duration-ms="203321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreate -->
+      </class> <!-- testpackg.TestClassEM -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
